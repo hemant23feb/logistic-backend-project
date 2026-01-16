@@ -1,0 +1,5 @@
+#Not push node_modules
+node_modules/
+.env
+logs/
+.DS_Store
